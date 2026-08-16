@@ -1,0 +1,6 @@
+*.mp4
+.env
+palette.png
+__pycache__/
+*.pyc
+.venv/
